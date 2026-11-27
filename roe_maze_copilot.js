@@ -1,4 +1,4 @@
-// ==UserScript==
+// ==UserScript== 
 // @name         TDS ROE Maze One-Stop Co-Pilot
 // @namespace    https://tds-network-games.sanand.workers.dev/
 // @version      2.3.0
